@@ -1,7 +1,15 @@
+import './css/App.css'
+
 function App() {
 
     return (
-        <p>Your questions, answered</p>
+        <div className="layout">
+            <aside className="sidebar">Sidebar</aside>
+            <div className="right">
+                <header className="topbar">Top area</header>
+                <main className="main">Main area</main>
+            </div>
+        </div>
     )
 }
 

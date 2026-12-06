@@ -1,0 +1,9 @@
+html, body, #root { height: 100%; margin: 0; }
+
+.layout { display: flex; height: 100%; }
+.sidebar { width: 220px; background: #1f2937; color: #fff; padding: 16px; }
+.right { flex: 1; display: flex; flex-direction: column; }
+.topbar { height: 56px; background: #f3f4f6; padding: 0 16px; display: flex; align-items: center; }
+.main { flex: 1; padding: 16px; overflow: auto; }
+
+/* above, is the v2.sidebar layout */
