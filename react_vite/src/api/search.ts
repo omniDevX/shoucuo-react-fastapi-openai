@@ -1,10 +1,10 @@
 import type { Item } from '../types/item'
-import { config } from '@/src/config';
+// import { config } from '@/src/config';
 
 
 export async function searchItems(query: string): Promise<Item[]> {
     const res = await fetch(
-        `${config.api.fastapiUrl}/search?q=${encodeURIComponent(query)}`
+        `https://shoucuo.fastapicloud.dev/search?q=${encodeURIComponent(query)}`
     )
 
     if (!res.ok) {throw new Error(`API error: ${res.status}`)}
