@@ -12,9 +12,10 @@ function App() {
         <div className="layout">
             <aside className="sidebar">Sidebar</aside>
             <div className="right">
-                <header className="topbar">Top area</header>
-                <main className="main">
+                <header className="topbar">
                     <SearchBar onSearch={search} />
+                </header>
+                <main className="main">
                     <ResultList items={results} loading={loading} />
                 </main>
             </div>
