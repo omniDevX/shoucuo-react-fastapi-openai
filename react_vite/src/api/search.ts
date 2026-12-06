@@ -10,5 +10,6 @@ export async function searchItems(query: string): Promise<Item[]> {
     if (!res.ok) {throw new Error(`API error: ${res.status}`)}
 
     const data = await res.json()
+    console.log('API response:', data) // Log the entire response for debugging
     return data.products
 }
