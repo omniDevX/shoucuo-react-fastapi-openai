@@ -1,12 +1,12 @@
 import './css/App.css'
 
-import { useFormState } from 'src/hooks/useSearch'
-import {SearchBar} from '@/src/components/SearchBar'
-import { ResultList } from '@/src/components/ResultList'
+import useSearch from '@/src/hooks/userSearch'
+import SearchBar from '@/src/components/SearchBar'
+import ResultList from '@/src/components/ResultList'
 
 
 function App() {
-    const { results, loading, search } = useFormState()
+    const { results, loading, search } = useSearch()
 
     return (
         <div className="layout">
