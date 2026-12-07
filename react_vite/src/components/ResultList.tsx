@@ -11,7 +11,7 @@ export default function ResultList({ items, loading }: Props) {
     return (
         <ul className="results">
             {items.map((item) => (
-                <li key={item.id}>{item.title}</li>
+                <li key={item.id}>{item.name}</li>
             ))}
         </ul>
     )
